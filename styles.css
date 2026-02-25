@@ -1,0 +1,39 @@
+body{
+    background-color: cornflowerblue;
+     display: flex;
+    justify-content: center;
+}
+.box{
+    background-color: rgb(0, 255, 221);
+    height: 500px;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+     text-align: center;
+}
+
+img{
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+     display: block;
+    margin: 0 auto;
+}
+.txt{
+    color: black;
+    padding: 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+    text-align: center;
+}
+
+
+button{
+    background: #2d750ca2;
+    height: 50px;
+    width: 100px;
+    border: none;
+    border-radius: 5px;
+
+}
